@@ -6,7 +6,7 @@
 #via img{display:block;height:96px;width:auto;max-width:88vw;object-fit:contain;transform:rotate(-2deg);transition:transform .15s}#via:active img{transform:rotate(0) scale(.96)}@media(hover:hover){#via:hover img{transform:rotate(0) scale(1.03)}}@media(prefers-reduced-motion:reduce){#via img{transition:none}}
 #bar{display:flex;align-items:center;gap:12px;height:64px;padding:0 16px env(safe-area-inset-bottom)}#play{width:48px;height:48px;flex:none;border-radius:50%;background:#c8493b;padding:0}#play svg{display:block;margin:auto}
 #pos{flex:1;min-width:0;height:44px;margin:0;accent-color:#fed728}#tempo{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}:focus-visible{outline:3px solid #fed728;outline-offset:2px}</style></head>
-<body><video id="v" src="video.mp4?6" poster="copertina.jpg?6" playsinline preload="auto"></video>
+<body><video id="v" src="video.mp4?7" poster="copertina.jpg?7" playsinline preload="auto"></video>
 <button type="button" id="via"><img src="parti.webp" alt="Tocca per far partire il disco"></button>
 <link rel="preload" as="image" href="riascolta.webp"><div id="bar"><button type="button" id="play" aria-label="Riproduci"><svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M5 2l15 9-15 9z"/></svg></button><input type="range" id="pos" min="0" max="120" step="0.1" value="0" aria-label="Punto del video"><span id="tempo">0:00 / 2:00</span></div>
 <script>const $=i=>document.getElementById(i),V=$('v'),via=$('via'),P=$('play'),R=$('pos'),m=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');let trascina=false;
