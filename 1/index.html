@@ -1,5 +1,10 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Un vinile per te</title>
-<style>html,body{height:100%;margin:0}body{display:grid;place-content:center;justify-items:center;gap:32px;background:#f3e6cf;color:#2b211a;font:600 22px/1.4 Georgia,serif;text-align:center}
-.d{width:70vmin;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#2b211a 2%,#ff6a13 2.5% 18%,#4fa3e0 18.5% 21%,#111 21.5% 26%,transparent 26%),repeating-radial-gradient(circle,#111 0 3px,#2c2c2c 3px 5px);box-shadow:0 10px 24px #0005}</style></head>
-<body><div class="d"></div><p>Il disco sta per partire…</p></body></html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#2b211a"><title>Un vinile per te</title>
+<style>html,body{height:100%;margin:0;background:#2b211a;overflow:hidden}video{position:fixed;inset:0;width:100%;height:100%;object-fit:contain}
+button{position:fixed;inset:0;width:100%;border:0;background:none;padding:0 0 max(9vh,env(safe-area-inset-bottom));display:flex;align-items:flex-end;justify-content:center;-webkit-tap-highlight-color:transparent;cursor:pointer}
+span{background:#fff4e0;color:#2b211a;font:700 20px/1.2 -apple-system,system-ui,sans-serif;padding:16px 26px;border-radius:8px;transform:rotate(-1.5deg);box-shadow:0 6px 16px #0007}button[hidden]{display:none}</style></head>
+<body><video src="video.mp4" poster="copertina.jpg" playsinline preload="auto"></video><button type="button"><span>Tocca per far partire il disco</span></button>
+<script>const v=document.querySelector('video'),b=document.querySelector('button'),s=b.firstChild;
+b.onclick=()=>{b.hidden=true;v.currentTime=0;v.play().catch(()=>{b.hidden=false})};
+v.onclick=()=>v.paused?v.play():v.pause();
+v.onended=()=>{s.textContent='Riascolta';b.hidden=false};</script></body></html>
