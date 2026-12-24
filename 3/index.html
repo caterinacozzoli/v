@@ -6,7 +6,7 @@
 #via span{background:#fff4e0;color:#0b1d24;font-size:20px;font-weight:700;padding:18px 26px;border-radius:8px;transform:rotate(-1.5deg);box-shadow:0 6px 16px #0007}
 #bar{display:flex;align-items:center;gap:12px;height:64px;padding:0 16px env(safe-area-inset-bottom)}#play{width:48px;height:48px;flex:none;border-radius:50%;background:#1f7a72;padding:0}#play svg{display:block;margin:auto}
 #pos{flex:1;min-width:0;height:44px;margin:0;accent-color:#efb45c}#tempo{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}:focus-visible{outline:3px solid #efb45c;outline-offset:2px}</style></head>
-<body><video id="v" src="video.mp4?1" poster="copertina.jpg?1" aria-label="Video di Natale in carta ritagliata sulle note di Remember a Day dei Pink Floyd" playsinline preload="auto"></video>
+<body><video id="v" src="video.mp4?2" poster="copertina.jpg?2" aria-label="Video di Natale in carta ritagliata sulle note di Remember a Day dei Pink Floyd" playsinline preload="auto"></video>
 <button type="button" id="via"><span>Tocca per far partire il disco</span></button>
 <div id="bar"><button type="button" id="play" aria-label="Riproduci"><svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M5 2l15 9-15 9z"/></svg></button><input type="range" id="pos" min="0" max="150" step="0.1" value="0" aria-label="Punto del video"><span id="tempo">0:00 / 2:30</span></div>
 <script>const $=i=>document.getElementById(i),V=$('v'),via=$('via'),P=$('play'),R=$('pos'),m=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');let trascina=false;
